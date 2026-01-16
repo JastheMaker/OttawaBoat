@@ -1,0 +1,7 @@
+{
+  "name": "Ottawa Boat Cleaning & Maintenance",
+  "description": "Professional marine detailing and value preservation services for boat owners in the Ottawa region, featuring mobile service and seasonal maintenance packages.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
